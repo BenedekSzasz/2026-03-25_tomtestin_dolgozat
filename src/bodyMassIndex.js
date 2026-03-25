@@ -1,5 +1,5 @@
 /*
-* File: bmi.js
+* File: bodyMassIndex.js
 * Author: Szász Benedek
 * Copyright: 2026, Szász Benedek
 * Group: Szoft I N
